@@ -287,7 +287,9 @@ return {
             cmd = {
                 'clangd',
                 '--background-index',
+                '--background-index-priority=normal',
                 '--completion-style=detailed',
+                '-j=8',
                 '--header-insertion=never',
                 '--all-scopes-completion',
                 -- to get func for libs from nix
